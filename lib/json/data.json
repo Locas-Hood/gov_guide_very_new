@@ -1,0 +1,298 @@
+{
+  "last_update": "2026-05-05",
+  "syrian_provinces": [
+    "Damascus", "Rural Damascus", "Aleppo", "Homs", "Hama", "Latakia", "Tartous",
+    "Idlib", "Deir ez-Zor", "Hasaka", "Raqqa", "Sweida", "Daraa", "Quneitra"
+  ],
+  "syrian_provinces_ar": [
+    "دمشق", "ريف دمشق", "حلب", "حمص", "حماة", "اللاذقية", "طرطوس", 
+    "إدلب", "دير الزور", "الحسكة", "الرقة", "السويداء", "درعا", "القنيطرة"
+  ],
+  "ministries": [
+    {
+      "id": 1,
+      "name_ar": "وزارة الداخلية",
+      "name_en": "Ministry of Interior",
+      "directorates": [
+        {"name_ar": "فرع الهجرة والجوازات", "name_en": "Immigration and Passport Branch", "provinces": "جميع المحافظات"},
+        {"name_ar": "مديرية الشؤون المدنية", "name_en": "Civil Affairs Directorate", "provinces": "جميع المحافظات"},
+        {"name_ar": "فرع المرور", "name_en": "Traffic Branch", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "جواز سفر (عادي/مستعجل/فوري)", "title_en": "Passport (Regular/Urgent/Immediate)", "req": ["هوية", "صور", "تجنيد"], "req_en": ["ID", "Photos", "Military Certificate"], "link": "https://ecsc.gov.sy"},
+        {"title_ar": "إخراج قيد/بيان عائلي", "title_en": "Family Record Extract", "req": ["رقم وطني"], "req_en": ["National ID"], "link": "https://ecsc.gov.sy"}
+      ]
+    },
+    {
+      "id": 2,
+      "name_ar": "وزارة النقل",
+      "name_en": "Ministry of Transport",
+      "directorates": [
+        {"name_ar": "مديرية النقل البري", "name_en": "Road Transport Directorate", "provinces": "جميع المحافظات"},
+        {"name_ar": "المديرية العامة للموانئ", "name_en": "General Ports Directorate", "provinces": ["اللاذقية", "طرطوس"]}
+      ],
+      "services": [
+        {"title_ar": "تجديد ميكانيك السيارة", "title_en": "Vehicle Mechanical Renewal", "req": ["دفتر السيارة", "فحص فني"], "req_en": ["Vehicle Registration", "Technical Inspection"], "link": "http://mot.gov.sy"},
+        {"title_ar": "منح رخصة قيادة", "title_en": "Driving License Issuance", "req": ["فحص طبي", "مدرسة سواقة"], "req_en": ["Medical Exam", "Driving School"], "link": "http://mot.gov.sy"}
+      ]
+    },
+    {
+      "id": 3,
+      "name_ar": "وزارة العدل",
+      "name_en": "Ministry of Justice",
+      "directorates": [
+        {"name_ar": "القصر العدلي / الكاتب بالعدل", "name_en": "Judicial Palace / Notary Office", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "لا حكم عليه (سجل عدلي)", "title_en": "Clean Criminal Record", "req": ["هوية"], "req_en": ["ID"], "link": "https://ecsc.gov.sy"},
+        {"title_ar": "تنظيم وكالة قانونية", "title_en": "Legal Power of Attorney", "req": ["حضور الموكل", "هوية"], "req_en": ["Client Presence", "ID"], "link": "http://moj.gov.sy"}
+      ]
+    },
+    {
+      "id": 4,
+      "name_ar": "وزارة الخارجية والمغتربين",
+      "name_en": "Ministry of Foreign Affairs",
+      "directorates": [
+        {"name_ar": "مكتب التصديق القنصلي", "name_en": "Consular Certification Office", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "تصديق الوثائق والشهادات", "title_en": "Document Authentication", "req": ["الوثيقة الأصلية", "طوابع"], "req_en": ["Original Document", "Stamps"], "link": "https://ecsc.gov.sy"}
+      ]
+    },
+    {
+      "id": 5,
+      "name_ar": "وزارة الصحة",
+      "name_en": "Ministry of Health",
+      "directorates": [
+        {"name_ar": "مديرية الصحة", "name_en": "Health Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "دفتر العائلة الصحي / لقاحات", "title_en": "Family Health Record / Vaccinations", "req": ["بيان ولادة"], "req_en": ["Birth Certificate"], "link": "http://moh.gov.sy"}
+      ]
+    },
+    {
+      "id": 6,
+      "name_ar": "وزارة التربية",
+      "name_en": "Ministry of Education",
+      "directorates": [
+        {"name_ar": "مديرية التربية", "name_en": "Education Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "تصديق شهادة التعليم الأساسي/الثانوي", "title_en": "Certificate Authentication", "req": ["الشهادة الأصلية"], "req_en": ["Original Certificate"], "link": "http://moed.gov.sy"}
+      ]
+    },
+    {
+      "id": 7,
+      "name_ar": "وزارة التعليم العالي",
+      "name_en": "Ministry of Higher Education",
+      "directorates": [
+        {"name_ar": "شؤون الطلاب المركزية في الجامعات", "name_en": "Central Student Affairs", "provinces": ["دمشق", "حلب", "حمص", "اللاذقية", "حماة", "طرطوس", "دير الزور"]}
+      ],
+      "services": [
+        {"title_ar": "المفاضلة الجامعية", "title_en": "University Admission", "req": ["رقم الاكتتاب"], "req_en": ["Registration Number"], "link": "http://mohe.gov.sy"}
+      ]
+    },
+    {
+      "id": 8,
+      "name_ar": "وزارة الاتصالات وتقانة المعلومات",
+      "name_en": "Ministry of Communications",
+      "directorates": [
+        {"name_ar": "الشركة السورية للاتصالات", "name_en": "Syrian Telecom", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "طلب خط أرضي / بوابة ADSL", "title_en": "Landline / ADSL Request", "req": ["هوية", "عقد ملكية/آجار"], "req_en": ["ID", "Property Deed/Lease"], "link": "https://syriantelecom.com.sy"}
+      ]
+    },
+    {
+      "id": 9,
+      "name_ar": "وزارة الكهرباء",
+      "name_en": "Ministry of Electricity",
+      "directorates": [
+        {"name_ar": "الشركة العامة للكهرباء", "name_en": "General Electricity Company", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "اشتراك عداد كهرباء جديد", "title_en": "New Electricity Meter", "req": ["رخصة بناء", "هوية"], "req_en": ["Building License", "ID"], "link": "http://moe.gov.sy"}
+      ]
+    },
+    {
+      "id": 10,
+      "name_ar": "وزارة الموارد المائية",
+      "name_en": "Ministry of Water Resources",
+      "directorates": [
+        {"name_ar": "مؤسسة المياه والصرف الصحي", "name_en": "Water Authority", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "اشتراك عداد مياه", "title_en": "Water Meter Subscription", "req": ["سند ملكية", "هوية"], "req_en": ["Property Deed", "ID"], "link": "http://mowr.gov.sy"}
+      ]
+    },
+    {
+      "id": 11,
+      "name_ar": "وزارة المالية",
+      "name_en": "Ministry of Finance",
+      "directorates": [
+        {"name_ar": "مديرية المالية", "name_en": "Finance Directorate", "provinces": "جميع المحافظات"},
+        {"name_ar": "مديرية العقارات (المصالح العقارية)", "name_en": "Real Estate Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "بيان قيد عقاري", "title_en": "Real Estate Certificate", "req": ["رقم العقار"], "req_en": ["Property Number"], "link": "https://ecsc.gov.sy"},
+        {"title_ar": "براءة ذمة مالية", "title_en": "Financial Clearance", "req": ["طلب رسمي"], "req_en": ["Official Request"], "link": "http://syrianfinance.gov.sy"}
+      ]
+    },
+    {
+      "id": 12,
+      "name_ar": "وزارة الإدارة المحلية والبيئة",
+      "name_en": "Ministry of Local Administration",
+      "directorates": [
+        {"name_ar": "مجلس المدينة / المحافظة", "name_en": "City Council", "provinces": "جميع المحافظات"},
+        {"name_ar": "مديرية الخدمات الفنية", "name_en": "Technical Services", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "ترخيص بناء", "title_en": "Building License", "req": ["مخططات هندسية"], "req_en": ["Engineering Plans"], "link": "https://ecsc.gov.sy"}
+      ]
+    },
+    {
+      "id": 13,
+      "name_ar": "وزارة الزراعة والإصلاح الزراعي",
+      "name_en": "Ministry of Agriculture",
+      "directorates": [
+        {"name_ar": "مديرية الزراعة", "name_en": "Agriculture Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "رخصة حفر بئر", "title_en": "Well Drilling License", "req": ["سند ملكية"], "req_en": ["Property Deed"], "link": "http://moaar.gov.sy"}
+      ]
+    },
+    {
+      "id": 14,
+      "name_ar": "وزارة التجارة الداخلية وحماية المستهلك",
+      "name_en": "Ministry of Internal Trade",
+      "directorates": [
+        {"name_ar": "مديرية التجارة الداخلية", "name_en": "Trade Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "سجل تجاري (فردي/شركات)", "title_en": "Commercial Registry", "req": ["عقد آجار تجاري", "هوية"], "req_en": ["Commercial Lease", "ID"], "link": "http://mwt.gov.sy"}
+      ]
+    },
+    {
+      "id": 15,
+      "name_ar": "وزارة الصناعة",
+      "name_en": "Ministry of Industry",
+      "directorates": [
+        {"name_ar": "مديرية الصناعة", "name_en": "Industry Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "سجل صناعي", "title_en": "Industrial Registry", "req": ["ترخيص منشأة"], "req_en": ["Facility License"], "link": "http://syrian-industry.gov.sy"}
+      ]
+    },
+    {
+      "id": 16,
+      "name_ar": "وزارة النفط والثروة المعدنية",
+      "name_en": "Ministry of Petroleum",
+      "directorates": [
+        {"name_ar": "شركة المحروقات (سادكوب)", "name_en": "Petroleum Company", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "الحصول على مخصصات المحروقات", "title_en": "Fuel Rations", "req": ["البطاقة الذكية"], "req_en": ["Smart Card"], "link": "https://ecsc.gov.sy"}
+      ]
+    },
+    {
+      "id": 17,
+      "name_ar": "وزارة السياحة",
+      "name_en": "Ministry of Tourism",
+      "directorates": [
+        {"name_ar": "مديرية السياحة", "name_en": "Tourism Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "ترخيص منشأة سياحية", "title_en": "Tourism License", "req": ["موافقة صحية", "مخطط"], "req_en": ["Health Approval", "Plan"], "link": "http://syriatourism.org"}
+      ]
+    },
+    {
+      "id": 18,
+      "name_ar": "وزارة الشؤون الاجتماعية والعمل",
+      "name_en": "Ministry of Social Affairs",
+      "directorates": [
+        {"name_ar": "مديرية الشؤون الاجتماعية", "name_en": "Social Affairs", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "شهادة قيد عمل (كبير عمل)", "title_en": "Employment Certificate", "req": ["هوية", "شهادة دراسية"], "req_en": ["ID", "Educational Certificate"], "link": "http://mosal.gov.sy"}
+      ]
+    },
+    {
+      "id": 19,
+      "name_ar": "وزارة الثقافة",
+      "name_en": "Ministry of Culture",
+      "directorates": [
+        {"name_ar": "مديرية الثقافة", "name_en": "Culture Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "حماية حقوق المؤلف", "title_en": "Copyright Protection", "req": ["نسخة من العمل"], "req_en": ["Copy of Work"], "link": "http://moc.gov.sy"}
+      ]
+    },
+    {
+      "id": 20,
+      "name_ar": "وزارة الأوقاف",
+      "name_en": "Ministry of Awqaf",
+      "directorates": [
+        {"name_ar": "مديرية الأوقاف", "name_en": "Awqaf Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "تسجيل دورس دينية/حج", "title_en": "Religious Classes/Hajj", "req": ["هوية"], "req_en": ["ID"], "link": "http://mowa.gov.sy"}
+      ]
+    },
+    {
+      "id": 21,
+      "name_ar": "وزارة الإعلام",
+      "name_en": "Ministry of Information",
+      "directorates": [
+        {"name_ar": "المركز الإذاعي والتلفزيوني", "name_en": "Broadcasting Center", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "ترخيص مطبوعة/موقع إلكتروني", "title_en": "Publication License", "req": ["سجل تجاري"], "req_en": ["Commercial Registry"], "link": "http://moi.gov.sy"}
+      ]
+    },
+    {
+      "id": 22,
+      "name_ar": "وزارة الاقتصاد والتجارة الخارجية",
+      "name_en": "Ministry of Economy",
+      "directorates": [
+        {"name_ar": "مديرية الاقتصاد", "name_en": "Economy Directorate", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "إجازة استيراد/تصدير", "title_en": "Import/Export License", "req": ["سجل تجاري", "انتساب غرف تجارة"], "req_en": ["Commercial Registry", "Chamber Membership"], "link": "http://syreneconomy.gov.sy"}
+      ]
+    },
+    {
+      "id": 23,
+      "name_ar": "وزارة الإسكان والأشغال العامة",
+      "name_en": "Ministry of Housing",
+      "directorates": [
+        {"name_ar": "المؤسسة العامة للإسكان", "name_en": "Housing Authority", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "الاكتتاب على مسكن شبابي", "title_en": "Youth Housing", "req": ["دفتر عائلة", "عدم استفادة"], "req_en": ["Family Book", "Non-Benefit Cert"], "link": "http://mwh.gov.sy"}
+      ]
+    },
+    {
+      "id": 24,
+      "name_ar": "وزارة التنمية الإدارية",
+      "name_en": "Ministry of Administrative Development",
+      "directorates": [
+        {"name_ar": "مركز التنمية الإدارية في المحافظة", "name_en": "Development Center", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "التقدم لمسابقات التوظيف المركزية", "title_en": "Employment Exam", "req": ["هوية", "شهادة علمية"], "req_en": ["ID", "Educational Cert"], "link": "http://msad.gov.sy"}
+      ]
+    },
+    {
+      "id": 25,
+      "name_ar": "الاتحاد الرياضي العام (بمثابة وزارة الرياضة)",
+      "name_en": "General Sports Federation",
+      "directorates": [
+        {"name_ar": "اللجنة التنفيذية للاتحاد الرياضي", "name_en": "Executive Committee", "provinces": "جميع المحافظات"}
+      ],
+      "services": [
+        {"title_ar": "انتساب لنادٍ رياضي", "title_en": "Sports Club Membership", "req": ["صور شخصية", "هوية"], "req_en": ["Personal Photos", "ID"], "link": "http://gsf-syria.org"}
+      ]
+    }
+  ]
+}
+
